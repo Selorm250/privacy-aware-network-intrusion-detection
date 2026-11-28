@@ -16,3 +16,7 @@ The package preserves aggregate CSV tables, JSON protocols, feature assessments 
 ## Packaging checks
 
 The aggregate verification script passed. The plotting script ran successfully and regenerated all 15 figure files from saved results. The final benchmark engine was syntax-checked, but its training replay was not executed.
+
+## Documentation revision — 28 November 2026
+
+The README, citation metadata and methodology clarification were updated to reflect the revised unpublished manuscript. Two explanatory diagrams were added; no numerical data, experimental code or archived empirical figures were changed. The checksum manifest was regenerated against the supplied package plus these changes. The saved-results verification script passed again without training; both ranking rules reproduced all 30 validation groups and all six full-training ranking groups. This remains an aggregate and ranking consistency check, not independent end-to-end reproduction.
