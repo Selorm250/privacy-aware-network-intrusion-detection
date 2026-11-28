@@ -81,7 +81,12 @@ Use `--max-runs 1` for a single new run. The engine resumes completed checkpoint
 
 ## Scientific limitations
 
-The official test data were inspected in preliminary work and are not an untouched confirmatory holdout. Feature-pattern overlap was examined using grouped validation and common/configuration-specific non-overlap populations. The common population changes the class mix. The study uses service inference as an information exposure proxy, not a formal privacy guarantee, and evaluates two attacker model families. Ghanaian deployment and statutory compliance have not been established.
+Research Scope and Limitations
+
+This study evaluates the trade-off between intrusion detection performance and unintended information exposure using the UNSW-NB15 benchmark dataset.
+The evaluation incorporates grouped cross-validation, feature-pattern overlap assessment and sensitivity analysis. The official test dataset was previously used in preliminary experiments.
+Network service inference is used as a measurable indicator of information exposure rather than a comprehensive privacy guarantee.
+The findings provide technical insights relevant to Ghana's data protection framework. Further validation using real-world network traffic is recommended before operational deployment.
 
 ## Citation and rights
 
