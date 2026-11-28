@@ -1,0 +1,10 @@
+{
+    "Recorded_UTC": "2026-11-25T23:20:20.615643+00:00",
+    "Python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "Pandas": "2.2.3",
+    "NumPy": "2.4.6",
+    "Scikit-learn": "1.6.1",
+    "Joblib": "1.6.0",
+    "Platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "Random_Seed": 42
+}

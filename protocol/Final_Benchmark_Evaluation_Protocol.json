@@ -1,0 +1,77 @@
+{
+    "Created_UTC": "2026-11-27T05:47:31.919092+00:00",
+    "Random_Seed": 42,
+    "Training_Dataset": "UNSW_NB15_training-set.csv",
+    "Testing_Dataset": "UNSW_NB15_testing-set.csv",
+    "Detection_Model": "Random Forest",
+    "Inference_Models": [
+        "Logistic Regression",
+        "Random Forest"
+    ],
+    "Candidate_Configurations": [
+        {
+            "Configuration": "FB-41",
+            "Lambda": -1.0,
+            "Purpose": "Full eligible baseline"
+        },
+        {
+            "Configuration": "CS-12",
+            "Lambda": 0.0,
+            "Purpose": "Conventional 12-feature baseline"
+        },
+        {
+            "Configuration": "CS-27",
+            "Lambda": 0.0,
+            "Purpose": "Conventional 27-feature baseline"
+        },
+        {
+            "Configuration": "EA-12",
+            "Lambda": 2.0,
+            "Purpose": "Exposure-reduction candidate"
+        },
+        {
+            "Configuration": "EA-27",
+            "Lambda": 2.0,
+            "Purpose": "Intermediate trade-off candidate"
+        },
+        {
+            "Configuration": "EA-27",
+            "Lambda": 1.0,
+            "Purpose": "Security-oriented candidate"
+        }
+    ],
+    "Feature_Selection_Rules": [
+        "Recalculate feature rankings using training data only",
+        "Exclude id, attack_cat, label and service from predictors",
+        "Use the original mutual information methodology",
+        "Do not use test data for feature selection"
+    ],
+    "Detection_Metrics": [
+        "Accuracy",
+        "Precision",
+        "Recall",
+        "F1",
+        "Macro F1",
+        "Balanced Accuracy",
+        "False Positive Rate",
+        "False Negative Rate",
+        "ROC AUC",
+        "Average Precision"
+    ],
+    "Inference_Metrics": [
+        "Accuracy",
+        "Macro F1",
+        "Balanced Accuracy",
+        "Known-service Accuracy",
+        "Known-service Macro F1"
+    ],
+    "Primary_Exposure_Metric": "Maximum known-service Macro F1 across inference models",
+    "Evaluation_Populations": [
+        "Complete official test dataset",
+        "Common non-overlapping test population",
+        "Configuration-specific non-overlapping test population"
+    ],
+    "Hyperparameter_Policy": "Retain previously established model hyperparameters",
+    "Test_Set_Limitation": "The official test dataset was previously used for exploratory baseline experiments and is not a pristine unseen holdout.",
+    "Selection_Policy": "Do not change candidate configurations based on subsequent test performance."
+}

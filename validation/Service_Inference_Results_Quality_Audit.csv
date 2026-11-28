@@ -1,0 +1,26 @@
+Check,Status
+Total experiment records,PASS
+Unique experiment identifiers,PASS
+Experiment schedule alignment,PASS
+Accuracy validity,PASS
+Balanced_Accuracy validity,PASS
+Macro_Precision validity,PASS
+Macro_Recall validity,PASS
+Macro_F1 validity,PASS
+Weighted_F1 validity,PASS
+Known_Accuracy validity,PASS
+Known_Balanced_Accuracy validity,PASS
+Known_Macro_Precision validity,PASS
+Known_Macro_Recall validity,PASS
+Known_Macro_F1 validity,PASS
+Known_Weighted_F1 validity,PASS
+Known-service record counts,PASS
+Training and validation record totals,PASS
+Feature count consistency,PASS
+Service target and excluded columns absent,PASS
+Experimental configuration count,PASS
+Five distinct folds per configuration,PASS
+Validation fold identifiers,PASS
+Balanced accuracy and macro recall agreement,PASS
+Known-service balanced accuracy consistency,PASS
+Unspecified prediction counts,PASS

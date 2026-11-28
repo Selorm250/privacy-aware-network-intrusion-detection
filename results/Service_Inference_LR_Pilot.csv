@@ -1,0 +1,2 @@
+Records,Accuracy,Balanced_Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Weighted_F1,Fold,Configuration,Model,Original_Features,Encoded_Features,Preprocessing_Time_s,Training_Time_s,Prediction_Time_s,Training_Warnings
+35254,0.9673512225563057,0.5780474799525201,0.604536569704918,0.5780474799525201,0.576271056672076,0.9667303157368423,1,FB-41,Logistic Regression,41,181,1.6910512447357178,66.72128868103027,0.0158536434173584,scipy.optimize: The `disp` and `iprint` options of the L-BFGS-B solver are deprecated and will be removed in SciPy 1.18.0.

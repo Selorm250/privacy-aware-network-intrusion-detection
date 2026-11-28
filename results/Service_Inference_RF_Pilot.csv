@@ -1,0 +1,2 @@
+Records,Accuracy,Balanced_Accuracy,Macro_Precision,Macro_Recall,Macro_F1,Weighted_F1,Fold,Configuration,Model,Original_Features,Encoded_Features,Preprocessing_Time_s,Training_Time_s,Prediction_Time_s,Training_Warnings
+35254,0.9908946502524536,0.7644428780666697,0.9510106552158258,0.7644428780666697,0.8092033885860977,0.9907088849881026,1,FB-41,Random Forest,41,181,0.6569347381591797,90.51333832740784,1.0320253372192383,

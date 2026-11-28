@@ -1,0 +1,75 @@
+{
+    "Protocol_Version": "1.0",
+    "Status": "Draft - pending final validation design",
+    "Created_UTC": "2026-11-25T23:23:21.925045+00:00",
+    "Research_Title": "Operationalising Data Minimality in Network Intrusion Detection: A Privacy-Utility Assessment Informed by Ghana's Data Protection Framework",
+    "Research_Design": "Documentary analysis and quantitative experimental research",
+    "Dataset": "UNSW-NB15",
+    "Training_Records": 175341,
+    "Testing_Records": 82332,
+    "Security_Target": "label",
+    "Information_Exposure_Target": "service",
+    "Excluded_Predictors": [
+        "id",
+        "attack_cat",
+        "label"
+    ],
+    "Inference_Excluded_Predictors": [
+        "id",
+        "attack_cat",
+        "label",
+        "service"
+    ],
+    "Models": [
+        "Logistic Regression",
+        "Random Forest"
+    ],
+    "Feature_Configurations": {
+        "FB-42": 42,
+        "FB-41": 41,
+        "CS-27": 27,
+        "CS-12": 12,
+        "EA-27": 27,
+        "EA-12": 12,
+        "PA-12": 12
+    },
+    "Feature_Selection_Methods": [
+        "Conventional Mutual Information",
+        "Exposure-Aware Mutual Information",
+        "Literature-Informed Minimisation"
+    ],
+    "Security_Metrics": [
+        "Accuracy",
+        "Precision",
+        "Recall",
+        "F1-Score",
+        "False Positive Rate",
+        "False Negative Rate",
+        "ROC-AUC",
+        "Average Precision"
+    ],
+    "Inference_Metrics": [
+        "Accuracy",
+        "Macro F1-Score",
+        "Balanced Accuracy"
+    ],
+    "Random_Seed": 42,
+    "Research_Safeguards": [
+        "Fit preprocessing on training data only",
+        "Perform feature selection on training data only",
+        "Group matching predictor records during validation",
+        "Exclude service from inference predictors",
+        "Compare equal feature counts",
+        "Include naive service inference baselines",
+        "Evaluate non-overlapping test records",
+        "Document methodological changes",
+        "Treat previously inspected test results as exploratory",
+        "Do not equate service inference with personal data disclosure",
+        "Do not claim Ghanaian network traffic representation",
+        "Do not claim legal compliance from model performance"
+    ],
+    "Legal_Context": "Ghana",
+    "Primary_Legal_Reference": "Data Protection Act, 2012 (Act 843)",
+    "Legal_Status_Verification": "Pending",
+    "External_Validation": "Subject to feasibility"
+}

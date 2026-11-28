@@ -1,0 +1,24 @@
+Feature,Data_Type,Unique_Values,Measurement_Type,MI_Estimator_Type,Discrete_Mask,Unique_Ratio
+spkts,int64,480,Discrete numerical,Discrete,True,0.002737522883980358
+dpkts,int64,443,Discrete numerical,Discrete,True,0.0025265054950068724
+sloss,int64,409,Discrete numerical,Discrete,True,0.0023325976240582635
+dloss,int64,370,Discrete numerical,Discrete,True,0.0021101738897348595
+proto,object,133,Categorical,Discrete,True,0.0007585219657695576
+ct_dst_src_ltm,int64,54,Discrete numerical,Discrete,True,0.0003079713244477903
+ct_srv_dst,int64,52,Discrete numerical,Discrete,True,0.00029656497909787214
+ct_srv_src,int64,52,Discrete numerical,Discrete,True,0.00029656497909787214
+ct_dst_ltm,int64,50,Discrete numerical,Discrete,True,0.000285158633747954
+ct_src_ltm,int64,50,Discrete numerical,Discrete,True,0.000285158633747954
+ct_src_dport_ltm,int64,47,Discrete numerical,Discrete,True,0.00026804911572307676
+ct_dst_sport_ltm,int64,32,Discrete numerical,Discrete,True,0.00018250152559869055
+swin,int64,13,Discrete numerical,Discrete,True,7.414124477446804e-05
+sttl,int64,11,Discrete numerical,Discrete,True,6.273489942454988e-05
+ct_flw_http_mthd,int64,11,Discrete numerical,Discrete,True,6.273489942454988e-05
+trans_depth,int64,11,Discrete numerical,Discrete,True,6.273489942454988e-05
+state,object,9,Categorical,Discrete,True,5.1328554074631717e-05
+dwin,int64,7,Discrete numerical,Discrete,True,3.992220872471356e-05
+dttl,int64,6,Discrete numerical,Discrete,True,3.4219036049754475e-05
+ct_state_ttl,int64,5,Discrete numerical,Discrete,True,2.8515863374795397e-05
+is_ftp_login,int64,4,Discrete numerical,Discrete,True,2.281269069983632e-05
+ct_ftp_cmd,int64,4,Discrete numerical,Discrete,True,2.281269069983632e-05
+is_sm_ips_ports,int64,2,Discrete numerical,Discrete,True,1.140634534991816e-05

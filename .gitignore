@@ -1,0 +1,23 @@
+# Private data and local experiment outputs
+/datasets/*
+!/datasets/.gitkeep
+/data/*.csv
+/data/*.zip
+*.pcap
+*.pcapng
+*.joblib
+*.pkl
+*.pickle
+/experiments/final_benchmark/*
+!/experiments/final_benchmark/Final_Benchmark_Experiment_Schedule.json
+/generated_figures/
+*.tmp
+*.log
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db

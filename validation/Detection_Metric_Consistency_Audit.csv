@@ -1,0 +1,7 @@
+Metric,Passed,Failed
+Accuracy,140,0
+Precision,140,0
+Recall,140,0
+F1_Score,140,0
+False_Positive_Rate,140,0
+False_Negative_Rate,140,0

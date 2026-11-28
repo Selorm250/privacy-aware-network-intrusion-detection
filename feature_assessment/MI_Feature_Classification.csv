@@ -1,0 +1,42 @@
+Feature,Data_Type,Unique_Values,Measurement_Type,MI_Estimator_Type,Discrete_Mask
+dur,float64,74039,Quantitative,Continuous,False
+proto,object,133,Categorical,Discrete,True
+state,object,9,Categorical,Discrete,True
+spkts,int64,480,Discrete numerical,Discrete,True
+dpkts,int64,443,Discrete numerical,Discrete,True
+sbytes,int64,7214,Quantitative,Continuous,False
+dbytes,int64,6660,Quantitative,Continuous,False
+rate,float64,76991,Quantitative,Continuous,False
+sttl,int64,11,Discrete numerical,Discrete,True
+dttl,int64,6,Discrete numerical,Discrete,True
+sload,float64,80885,Quantitative,Continuous,False
+dload,float64,77474,Quantitative,Continuous,False
+sloss,int64,409,Discrete numerical,Discrete,True
+dloss,int64,370,Discrete numerical,Discrete,True
+sinpkt,float64,76161,Quantitative,Continuous,False
+dinpkt,float64,74245,Quantitative,Continuous,False
+sjit,float64,77532,Quantitative,Continuous,False
+djit,float64,76831,Quantitative,Continuous,False
+swin,int64,13,Discrete numerical,Discrete,True
+stcpb,int64,75265,Quantitative,Continuous,False
+dtcpb,int64,75089,Quantitative,Continuous,False
+dwin,int64,7,Discrete numerical,Discrete,True
+tcprtt,float64,43319,Quantitative,Continuous,False
+synack,float64,40142,Quantitative,Continuous,False
+ackdat,float64,37708,Quantitative,Continuous,False
+smean,int64,1357,Quantitative,Continuous,False
+dmean,int64,1328,Quantitative,Continuous,False
+trans_depth,int64,11,Discrete numerical,Discrete,True
+response_body_len,int64,2386,Quantitative,Continuous,False
+ct_srv_src,int64,52,Discrete numerical,Discrete,True
+ct_state_ttl,int64,5,Discrete numerical,Discrete,True
+ct_dst_ltm,int64,50,Discrete numerical,Discrete,True
+ct_src_dport_ltm,int64,47,Discrete numerical,Discrete,True
+ct_dst_sport_ltm,int64,32,Discrete numerical,Discrete,True
+ct_dst_src_ltm,int64,54,Discrete numerical,Discrete,True
+is_ftp_login,int64,4,Discrete numerical,Discrete,True
+ct_ftp_cmd,int64,4,Discrete numerical,Discrete,True
+ct_flw_http_mthd,int64,11,Discrete numerical,Discrete,True
+ct_src_ltm,int64,50,Discrete numerical,Discrete,True
+ct_srv_dst,int64,52,Discrete numerical,Discrete,True
+is_sm_ips_ports,int64,2,Discrete numerical,Discrete,True
