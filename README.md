@@ -117,7 +117,7 @@ The official test data were inspected in preliminary work and are not an untouch
 
 ## Research transparency
 
-Generative AI (OpenAI ChatGPT) assisted with experimental code development, methodological discussion, research organisation, interpretation and documentation. The author takes responsibility for verification of the methodology, code, results and research content. No external funding was received and the author declares no competing interests. The study uses publicly available benchmark data and documents; no new network traffic or human-participant data were collected. No formal ethics committee exemption is claimed.
+OpenAI ChatGPT was used to assist with manuscript drafting, language refinement, research organization, technical support and document preparation. The author directed the research process, reviewed AI-generated outputs and takes full responsibility for the research methodology, verification of results, interpretation of findings and final manuscript content. No external funding was received and the author declares no competing interests. The study uses publicly available benchmark data and documents; no new network traffic or human-participant data were collected. No formal ethics committee exemption is claimed.
 
 ## Citation and rights
 
